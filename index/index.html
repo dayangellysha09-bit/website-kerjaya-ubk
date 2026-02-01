@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<title>Website Kerjaya UBK SMK Kidurong</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#f4f6fb;
+  line-height:1.7;
+}
+
+header{
+  background:linear-gradient(135deg,#1e3a8a,#2563eb);
+  color:white;
+  padding:25px;
+  text-align:center;
+}
+
+header img{
+  width:90px;
+  margin-bottom:10px;
+}
+
+nav{
+  background:#1e40af;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:white;
+  padding:12px 18px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav a:hover{
+  background:#172554;
+}
+
+.section{
+  max-width:900px;
+  margin:25px auto;
+  background:white;
+  padding:25px;
+  border-radius:14px;
+  box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.section h3{
+  color:#1e3a8a;
+}
+
+.btn{
+  display:inline-block;
+  background:#16a34a;
+  color:white;
+  padding:14px 22px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:bold;
+  margin-top:15px;
+}
+
+.btn:hover{
+  background:#15803d;
+}
+
+.motivasi{
+  font-style:italic;
+  color:#1e3a8a;
+  font-weight:bold;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+
+.card{
+  background:#eef2ff;
+  padding:15px;
+  border-radius:12px;
+}
+
+footer{
+  background:#1e3a8a;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+
+.privasi{
+  font-size:.9em;
+  color:#444;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo-smk-kidurong.png" alt="Logo SMK Kidurong">
+  <h1>Website Kerjaya Murid</h1>
+  <h2>Unit Bimbingan dan Kaunseling<br>SMK Kidurong</h2>
+  <p>Membantu Murid Merancang Masa Depan Kerjaya</p>
+</header>
+
+<nav>
+  <a href="#utama">Utama</a>
+  <a href="#inventori">Inventori</a>
+  <a href="#tafsiran">Tafsiran</a>
+  <a href="#awam">Universiti Awam</a>
+  <a href="#swasta">Universiti Swasta</a>
+  <a href="#hubungi">Hubungi UBK</a>
+</nav>
+
+<section id="utama" class="section">
+<h3>Selamat Datang</h3>
+<p>
+Portal ini dibangunkan oleh <strong>Unit Bimbingan dan Kaunseling SMK Kidurong</strong>
+untuk membantu murid mengenal pasti minat kerjaya serta merancang hala tuju
+pendidikan dengan lebih jelas dan yakin.
+</p>
+<p class="motivasi">
+“Kenali potensi diri, bina masa depan gemilang.”
+</p>
+</section>
+
+<section id="inventori" class="section">
+<h3>Inventori Minat Kerjaya (RIASEC)</h3>
+<p>
+Klik butang di bawah untuk menjawab Inventori Minat Kerjaya dan kenal pasti
+kecenderungan diri anda.
+</p>
+
+<a class="btn" href="https://forms.gle/bXvvNCSWt9KABG1Y7" target="_blank">
+Jawab Inventori Minat Kerjaya
+</a>
+</section>
+
+<section id="tafsiran" class="section">
+<h3>Tafsiran Minat Kerjaya</h3>
+
+<div class="grid">
+<div class="card"><b>Realistik</b><br>Teknikal, praktikal, mekanikal</div>
+<div class="card"><b>Investigatif</b><br>Sains, kajian, analisis</div>
+<div class="card"><b>Artistik</b><br>Seni, kreatif, reka bentuk</div>
+<div class="card"><b>Sosial</b><br>Pendidikan, khidmat masyarakat</div>
+<div class="card"><b>Enterprising</b><br>Perniagaan, kepimpinan</div>
+<div class="card"><b>Konvensional</b><br>Pentadbiran, data, pengurusan</div>
+</div>
+
+<p><em>
+Keputusan inventori akan dibincangkan bersama Guru Bimbingan dan Kaunseling
+dalam sesi kaunseling.
+</em></p>
+</section>
+
+<section id="awam" class="section">
+<h3>Universiti Awam Malaysia</h3>
+<ul>
+<li>Universiti Malaya (UM)</li>
+<li>Universiti Kebangsaan Malaysia (UKM)</li>
+<li>Universiti Sains Malaysia (USM)</li>
+<li>Universiti Putra Malaysia (UPM)</li>
+<li>Universiti Teknologi Malaysia (UTM)</li>
+<li>Universiti Pendidikan Sultan Idris (UPSI)</li>
+</ul>
+</section>
+
+<section id="swasta" class="section">
+<h3>Universiti Swasta Malaysia</h3>
+<ul>
+<li>Taylor’s University</li>
+<li>Sunway University</li>
+<li>INTI International University</li>
+<li>SEGi University</li>
+<li>Management & Science University (MSU)</li>
+<li>UCSI University</li>
+</ul>
+</section>
+
+<section id="hubungi" class="section">
+<h3>Hubungi Kami</h3>
+<p>
+Unit Bimbingan dan Kaunseling<br>
+SMK Kidurong
+</p>
+
+<p class="privasi">
+Maklumat murid adalah sulit dan digunakan untuk tujuan
+bimbingan dan kaunseling sahaja.
+</p>
+</section>
+
+<footer>
+© Unit Bimbingan dan Kaunseling SMK Kidurong
+</footer>
+
+</body>
+</html>
